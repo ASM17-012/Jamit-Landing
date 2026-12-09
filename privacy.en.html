@@ -403,41 +403,10 @@ html.embed .prose section[id] + section[id] .art{padding-top:20px;border-top:1px
       <dl class="meta">
         <dt>Status</dt><dd>In effect</dd>
         <dt>Effective date</dt><dd><time datetime="2026-08-25">August 25, 2026</time></dd>
-        <dt>Last updated</dt><dd><time datetime="2026-11-03">November 3, 2026</time> (the sixth revision takes effect on <time datetime="2026-11-20">November 20, 2026</time>)</dd>
+        <dt>Last updated</dt><dd><span class="tbd">[게시일]</span></dd>
         <!-- 본문을 고치면 이 날짜도 같이 올린다(시행 전인 개정이 있으면 괄호에 그 시행일을 함께) — 독자가 「바뀌었는가」를 판단하는 유일한 표지다. -->
         <dt>Related document</dt><dd><a class="x" href="terms.en.html">JAMIT Terms of Service</a></dd>
       </dl>
-
-      <!-- 사전 고지 배너(FEV-1251) — 2026-10-21 게시, 2026-11-20 시행일에 걷어낼 것(셋째 문단의 7차 안내와 머리말 「최종 수정」의 괄호도 함께 정리). 4차(FEV-799)와 달리 아래 본문은 이미 개정본이다.
-           앱의 문서 시트도 이 페이지를 그대로 띄우지만(TermsDocument.matching) 회원이 열어야 보이므로, 제14조 제1항의 앱 안 안내는 게시일에 이벤트 팝업이나 공지 알림으로 따로 한다. -->
-      <aside class="banner" role="note" aria-label="Notice of revision">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 3 2.5 20.5h19L12 3Z"/><path d="M12 10v4.5"/><path d="M12 17.5h.01"/>
-        </svg>
-        <div>
-          <b>The revised Privacy Policy reflecting recommendation alerts (sixth revision) takes effect on November 20, 2026</b>
-          <p>This revision reflects <strong>recommendation alerts</strong>. Only to members who have agreed to receive recommendation
-            alerts, we send app push notifications about posts and Its, and news about the Service, matched to information such as the
-            parts (instruments) you registered (<a class="x" href="#art-1">Article 1</a>, subparagraph 7), and for this purpose we record
-            whether you have agreed to receive recommendation alerts, the time and route of that choice, and related details
-            (<a class="x" href="#art-2">Article 2</a>). We have also added to <a class="x" href="#art-1">Article 1</a>, subparagraph 3, notices
-            essential to using the Service, such as those about maintenance, outages, changes to the Terms of Service or this Policy, and
-            required updates. These notices are sent regardless of consent to recommendation alerts, while push notifications announcing new
-            features and events are sent only as recommendation alerts (Article 1, subparagraphs 3 and 7). <strong>This revision increases the items collected and the purposes of
-            processing</strong>, so we are giving advance notice of it on this page from October 21, 2026.</p>
-          <p><strong>The text below already reflects this revision.</strong> Before the effective date, this revision applies only to members who choose
-            whether to receive recommendation alerts in the app, from the time they make that choice
-            (<a class="x" href="#addendum">Addendum</a>). Receiving recommendation alerts is optional, and you can turn them off at any
-            time under “Recommendation alerts” in the app’s settings. For inquiries, please contact
-            <a class="x" href="mailto:support@jamit.kr">support@jamit.kr</a>. On the same date, the
-            <a class="x" href="terms.en.html">Terms of Service</a> are also amended.</p>
-          <p><strong>Separately, we have reflected the seventh revision in the text below, and it takes effect on November 3, 2026.</strong>
-            It concerns collecting the search terms you enter when searching posts and Its, records of the posts and Its we showed you in
-            personalized order, and app error information (Google Firebase Crashlytics)
-            (<a class="x" href="#art-2">Article 2</a>·<a class="x" href="#addendum">Addendum</a>).</p>
-        </div>
-      </aside>
 
     </div>
 
@@ -468,13 +437,17 @@ html.embed .prose section[id] + section[id] .art{padding-top:20px;border-top:1px
           invisible to other users as soon as you delete them, but to prevent reported content from being deleted to
           avoid review, we keep them in a state that only the operator can see during that period.
           <a class="x" href="#art-3">Article 3</a></li>
-        <li><strong>We use your preferred genres and your parts to order the list of posts on Home, and your parts and
-          Its viewing history to order the Its feed.</strong> Preferred genres are optional, and not registering them
-          does not restrict your use of the service. Post views, genre filter selections, and Its viewing history are
-          used to refine those recommendations and to determine achievements, and <strong>are deleted after 90
+        <li><strong>We use your preferred genres, your parts, your app language setting, your post views and genre filter
+          selections, and records of the lists we showed you in personalized order to order the list of posts on Home, and your
+          preferred genres, your parts, your app language setting, and your Its viewing history to order the Its feed.</strong>
+          This only changes the order; nothing is removed from the lists. Preferred genres are optional, and not registering them
+          does not restrict your use of the service; if you have not registered them, we estimate the genres you are interested in
+          from your post views and genre filter selections in the last 30 days for the list of posts on Home, and we use
+          those estimates only while you scroll the list and do not store them in your member information. Post views,
+          genre filter selections, and Its viewing history are also used to determine achievements, and <strong>are deleted after 90
           days.</strong> The Its feed also reflects popularity, which combines the view counts and like counts of many
           members, but other users cannot see who viewed what. The search terms you enter when searching posts and Its are used to
-          improve search quality, and records of the lists we showed you in personalized order are used to improve
+          improve search quality, and records of the lists we showed you in personalized order are also used to evaluate and improve
           recommendations; both are deleted after 90 days.
           <a class="x" href="#art-1">Article 1</a>·<a class="x" href="#art-3">Article 3</a></li>
         <li><strong>We send recommendation alerts only to those who agree to receive them.</strong> Based on information
@@ -581,27 +554,35 @@ html.embed .prose section[id] + section[id] .art{padding-top:20px;border-top:1px
                    다른 이용자에게 노출되는 것(약관 제14조 제2항 제1호)이라 운영자 열람이 새 노출이 아니기 때문이다.
                    외부 리서처·협력사에 보여 주거나, 분석용 사본·클립을 따로 모아 두거나, 모델 학습에 쓰는 것은
                    이 호가 덮지 않는다 — 그때는 제4·5조(제3자 제공·위탁) 또는 제3조(보유 기간)를 함께 고칠 것. --></li>
-            <li><strong>Personalized recommendations</strong>: using the <strong>preferred genres</strong> and <strong>part
-              (instrument) information</strong> registered by a member to order the list of posts on Home, and using
-              <strong>part (instrument) information</strong> and <strong>Its viewing history</strong> to order the
-              Its feed, in an order closer to the member’s interests; and collecting <strong>records of post views and
-              genre filter selections</strong> and <strong>records of recommendation lists shown</strong> (which posts and Its were shown in which position) to improve the quality of those recommendations. The order of the Its feed
-              also reflects popularity, which combines the view counts and like counts of many members, and a member’s
-              viewing history is added to it only as a number from which it cannot be identified whose history it is.
+            <li><strong>Personalized recommendations</strong>: ordering the list of posts on Home and the Its feed in an order
+              closer to the member’s interests. The list of posts is ordered using the <strong>preferred genres</strong>
+              registered by a member (recent posts in those genres are gathered at the top of the list), <strong>part
+              (instrument) information</strong>, and the language of each post together with the member’s app
+              <strong>language setting</strong> (posts written in other languages are moved further back). <strong>Records of recommendation lists shown</strong> (which posts and Its were shown in which position) and <strong>records of post views</strong> are used to take posts that were shown more than once in the last 14 days but that the member neither opened nor uploaded a track to out of the posts gathered at the top of the list and move them further back. For members who have not registered preferred genres, genres of interest are estimated from
+              <strong>records of post views and genre filter selections</strong> in the last 30 days and used to gather recent posts in those genres at the top of the list; the estimated genres are used only while you scroll the list and are not stored in your member information. The Its feed is ordered using <strong>preferred
+              genres</strong> (compared with the genre of the post the Its was made from), <strong>part (instrument)
+              information</strong>, <strong>Its viewing history</strong>, and the language of the post the Its was made from
+              together with the member’s app <strong>language setting</strong>, and also reflects popularity, which combines the
+              view counts and like counts of many members; a member’s viewing history is added to that popularity only as a
+              number from which it cannot be identified whose history it is. Records of recommendation lists shown are also used
+              to evaluate and improve whether that order is actually helpful. This processing only changes the order of the
+              lists and does not remove posts or Its from them.
               Preferred genres are optional, and not registering them does not restrict your use of the Service. Who
               viewed what is <strong>not shown to other members</strong>, and this processing does not constitute an
               automated decision that has legal effects or similarly significant effects on users.
-              <!-- 🚨 **「정렬에 쓰는 것」과 「그 목적으로 모으는 것」을 일부러 가른다**(2026-09-23 리뷰에서 잡혔다).
-                   모집글 랭커에 실제로 곱해지는 개인 신호는 선호 장르와 연주 세션 둘뿐이고(PostFeedRanker의
-                   PREFERRED_GENRE_BOOST·OPEN_SESSION_BOOST), 열람·필터·시청 기록을 읽는 코드는 적재·정리·파기와
-                   업적 판정뿐이다 — 모집글 랭커는 그 리포지토리를 주입받지도 않는다. 초안은 그 셋을 「이용하여 정렬」이라
-                   적었는데 거짓이었다.
-                   숏폼 목록은 관심 세션(INTEREST_SESSION_BOOST)과 이미 본 곡의 벌점(SEEN_PENALTY, 시청 기록)을
-                   곱하고, 활동 항에 전체 회원의 서로 다른 시청자 수·좋아요 수를 쓴다(ShortformFeedRanker).
-                   두 앱이 추천순을 청하는 것은 dev 기준이다 — 그 빌드가 시행일 전에 스토어에 닿지 못하면 이 호와
-                   요약에서 숏폼을 다시 뺄 것.
-                   ⚠️ 랭커가 실제로 그 기록들을 읽기 시작하면 「수집·분석」을 「이용하여 정렬」로 옮긴다 — 항목이
-                   느는 것이 아니라 이미 고지한 목적 안이므로 30일 고지 대상은 아니다. -->
+              <!-- 🚨 **「정렬에 쓰는 것」과 「그 목적으로 모으는 것」을 일부러 가른다**(2026-09-23 리뷰에서 잡혔다) — 초안이
+                   랭커가 읽지 않는 기록까지 「이용하여 정렬」로 적어 거짓이었다. 정렬 쪽에는 랭커가 실제로 읽는 원료만 적는다.
+                   8차(FEV-1536) 기준 모집글 랭커의 개인 원료: 선호 장르(가산 + 최근 30일 그 장르 글을 위 칸으로, FEV-1533)·연주
+                   세션(세션 공백)·글 언어(posts.language)와 요청의 앱 언어(Accept-Language, 저장 안 함 — FEV-1312)·추천 목록 제공
+                   기록·열람 기록·내 트랙(최근 14일 두 번 이상 지나쳤는데 안 열고 내 트랙도 없는 글은 위 칸에서 빼고 ×0.3, FEV-1546)·선호 장르가 빈 회원은 최근 30일 열람·장르 필터 기록으로 추정한 장르
+                   (저장 안 함, FEV-1534 — 추정 장르는 커서의 ig로 쿼리 문자열에 실리지만 요청 로그는 getRequestURI라 남지 않는다. 칸에만 쓰고 ×1.4는 등록한 선호 장르에만). 열어 본 글을 내리는 감점(FEV-1242)은 FEV-1533이 걷었다.
+                   숏폼 랭커: 선호 장르(원 모집글 장르, FEV-1535)·관심 세션·이미 본 곡의 벌점(시청 기록)·원 모집글 언어와 요청의
+                   앱 언어(FEV-1313), 활동 항에 전체 회원의 서로 다른 시청자 수·좋아요 수(ShortformFeedRanker).
+                   🚨 위 서버 기능이 운영에 다 나간 뒤 게시할 것 — 먼저 나가면 하지 않는 처리를 적은 문서가 된다.
+                   ⚠️ 「언어 설정」은 제2조 표 알림 행의 항목 이름을 빌렸다. 랭커가 읽는 것은 그 저장값(device_tokens.locale)이
+                   아니라 요청마다 오는 앱 언어이고, 글 언어(posts.language)는 제2조 표에 행이 없다.
+                   ⚠️ 랭커가 기록을 더 읽기 시작하면 「수집」을 「이용하여 정렬」로 옮긴다 — 항목이 느는 것이 아니라 이미
+                   고지한 목적 안이므로 30일 고지 대상은 아니다. 새 항목을 모으는 것이면 다르다. -->
               <!-- 2026-10-20 4차 개정으로 추가(FEV-785·FEV-906·FEV-247·FEV-940). **제4호의 「이용 통계 분석 및
                    품질 개선」에 묻지 않고 따로 적는다** — 그쪽은 집계이고 이쪽은 **개인별로 다른 화면을 만드는**
                    처리라, 읽는 사람이 구별할 수 있어야 한다.
@@ -652,11 +633,11 @@ html.embed .prose section[id] + section[id] .art{padding-top:20px;border-top:1px
                     <!-- 2026-10-01 추가. 출석은 사용자×날짜(KST) 한 행에 그날 앱을 연 횟수만 남긴다(UserAttendance) — 탈퇴하면
                          UserWithdrawalPurger 가 지운다. 닉네임 검색어는 검색에만 쓰고 저장·로그하지 않는다. 모집글·숏폼 검색어는 아래 검색어 기록 행이 적는다.
                          요청 로그는 getRequestURI 라 쿼리 문자열이 안 남는다(단 staging ALB 원본 로그(Infra modules/api-access-logs, 11일)에는 keyword 가 남고, prod 에는 ALB 로그가 없다). -->
-                    <tr><td>Automatic collection</td><td>Viewing posts, selecting genre filters, viewing Its</td><td><strong>Identifiers and times of posts viewed and Its watched, genre filters selected and the screens on which they were selected, and how long an Its was played (playback duration) and the length of that video</strong><br><small>Used for personalized recommendations (Article 1, subparagraph 6) and determination of achievements (Article 1, subparagraph 2), and not shown to other members</small></td><td>Automatically collected</td></tr>
+                    <tr><td>Automatic collection</td><td>Viewing posts, selecting genre filters, viewing Its</td><td><strong>Identifiers and times of posts viewed and Its watched, genre filters selected and the screens on which they were selected, and how long an Its was played (playback duration) and the length of that video</strong><br><small>Used to set the order of personalized recommendations (Article 1, subparagraph 6) and to determine achievements (Article 1, subparagraph 2), and not shown to other members</small></td><td>Automatically collected</td></tr>
                     <!-- 재생 시간과 영상 길이는 완료율로 접지 않고 원본 둘을 그대로 남긴다(ShortformViewLog).
                          「몇 시에 봤다」와 「3분 중 2분 47초를 봤다」는 다른 정보라 따로 적는다(2026-09-23 리뷰). -->
                     <tr><td>Automatic collection</td><td>Searching posts and Its</td><td><strong>Search term records</strong> — the search terms entered, the screen searched (posts or Its), the number of search results, and the time of the search<br><small>Used to improve search quality and to understand which songs and artists members look for (Article 1, subparagraph 4); stored together with the member account and not shown to other members. Search terms for finding members (nicknames) are not stored</small></td><td>Automatically collected</td></tr>
-                    <tr><td>Automatic collection</td><td>Showing the list of posts on Home and the Its feed in personalized order</td><td><strong>Records of recommendation lists shown</strong> — the identifiers of the posts and Its shown, their position in the list (in which place each was shown), and the time they were shown<br><small>Used to evaluate and improve whether the order of personalized recommendations is actually helpful (Article 1, subparagraph 6); stored together with the member account and not shown to other members</small></td><td>Automatically collected</td></tr>
+                    <tr><td>Automatic collection</td><td>Showing the list of posts on Home and the Its feed in personalized order</td><td><strong>Records of recommendation lists shown</strong> — the identifiers of the posts and Its shown, their position in the list (in which place each was shown), and the time they were shown<br><small>Used to set the order of personalized recommendations (posts that were shown more than once but that the member neither opened nor uploaded a track to are moved further back) and to evaluate and improve whether that order is actually helpful (Article 1, subparagraph 6); stored together with the member account and not shown to other members</small></td><td>Automatically collected</td></tr>
                     <tr><td>Automatic collection</td><td>Recording a track in the app</td><td><strong>Recording diagnostic information</strong> — recording mode (recording along with the original song video, or recording along with another member’s track), device information (model name, OS version, app version), the type of connected audio output device (speaker, wired, Bluetooth, or other external output) and the Bluetooth connection type and product family (e.g., AirPods Pro; the name the user has given the device is not collected), audio latency, buffer, and sample rate settings, the result and time of the app’s “Calibrate sync” measurement, the automatic sync correction value applied to the recording, the number of times the audio device changed during recording and the number of interruptions such as incoming calls, when recording along with another member’s track the number of times and duration that track’s playback stopped, the device’s thermal and low-power state, camera orientation, and the recording length and take number<br><small>Used to identify the cause when a track is out of sync (Article 1, subparagraphs 2 and 4); visible only to the Operator, and retained and destroyed together with the relevant track</small></td><td>Automatically collected</td></tr>
                     <!-- 앱이 트랙 등록 요청에 싣는 recordingDiagnostics(iOS RecordingDiagnostics, Backend Track.recording_diagnostics).
                          서버는 필드를 거르지 않는다 — iOS·Android 모두 이 목록을 넘지 말 것(블루투스 이름은 제품군으로만).
@@ -1288,7 +1269,7 @@ html.embed .prose section[id] + section[id] .art{padding-top:20px;border-top:1px
               changes to the items collected or purposes).
               <!-- 2026-09-01 정정: 「서비스 내 공지사항」이라고 적었으나 앱에 공지사항 화면이 없다. 실제로 고지가
                    닿는 경로는 이 페이지(앱은 마이페이지·동의 화면에서 같은 주소를 시트로 연다)뿐이라 그렇게 적는다.
-                   앱에 공지 화면이 생기면 되돌릴 것. (2026-10-21 덧붙임: 6차 개정부터 앱 안 안내는 이 페이지에 더해 게시일에 이벤트 팝업(FEV-1170)이나 공지 알림으로 따로 한다 — 머리 배너 주석 참조.) --></li>
+                   앱에 공지 화면이 생기면 되돌릴 것. (2026-10-21 덧붙임: 6차 개정부터 앱 안 안내는 이 페이지에 더해 게시일에 이벤트 팝업(FEV-1170)이나 공지 알림으로 따로 한다.) --></li>
             <li>The revision history can be found in the <a class="x" href="#addendum">Addenda</a> to this document, and if
               you need a previous version of the Privacy Policy, you may request it at
               <a class="x" href="mailto:support@jamit.kr">support@jamit.kr</a>.
@@ -1446,8 +1427,7 @@ html.embed .prose section[id] + section[id] .art{padding-top:20px;border-top:1px
               member has agreed to receive recommendation alerts and the time, route, and related details of that choice, set out in
               <a class="x" href="#art-8">Article 8</a> how to turn off recommendation alerts, and also revised the summary (Key points).
               We send recommendation alerts only to members who agree; agreeing is optional and can be withdrawn at any time in the
-              app’s settings. <strong>This revision increases the items collected and the purposes of processing</strong>; we are giving
-              advance notice of it on this page from October 21, 2026, and this revision takes effect on November 20, 2026. However, for
+              app’s settings. <strong>This revision increases the items collected and the purposes of processing</strong>; we gave advance notice of it on this page from October 21, 2026, and this revision takes effect on November 20, 2026. However, for
               members who choose whether to receive recommendation alerts in the app before then, it applies from the time they make that
               choice.
               <!-- 2026-10-21 게시(FEV-1251). 약관·처리방침 버전값(jamit.terms.version·privacy-version)은 올리지 않는다 — 더해진 것은 선택 동의(추천 알림)뿐이라 전 회원 재동의 대상이 아니다.
@@ -1474,6 +1454,24 @@ html.embed .prose section[id] + section[id] .art{padding-top:20px;border-top:1px
               in the Key points accordingly.
               This revision takes effect on November 3, 2026. It is separate from the sixth revision above (effective November 20,
               2026) and takes effect before it.</li>
+            <li>Eighth revision of <span class="tbd">[시행일]</span> — We reflected how the order of <strong>personalized
+              recommendations</strong> is set. In <a class="x" href="#art-1">Article 1</a>, subparagraph 6, we set out that, for the list of posts on Home, recent posts in your preferred genres are gathered at the top of the list, posts that were shown more than once in the last 14 days but that you neither opened nor uploaded a track to are taken out of the posts gathered at the top and moved further back, and, for members who have not registered
+              preferred genres, genres of interest are estimated from records of post views and genre filter selections in the last
+              30 days (the estimated genres are used only while you scroll the list and are not stored in your member information) to set the order; and that preferred genres are also used to order the Its feed, and revised the Key points accordingly. Accordingly, we moved records of post views and genre filter selections and records of recommendation lists shown
+              from “collected to improve the quality of recommendations” to “used to set the order,” and also revised the purposes in
+              the table in <a class="x" href="#art-2">Article 2</a>. This processing only changes the order of the lists and does not
+              remove anything from them.
+              <strong>Also corrected</strong> — Both lists have used the language of each post and the member’s app language setting
+              to move posts written in other languages, and Its made from those posts, further back, but this was not stated in this Policy, so we set it out in <a class="x" href="#art-1">Article 1</a>, subparagraph 6, and added the app language setting to the Key points. The member’s app language setting used to set the order is a value the app sends with each request and is not separately stored for this purpose.
+              <strong>There are no changes that increase the items collected or broaden the purposes of processing</strong> — the
+              records used to set the order have been collected before (<a class="x" href="#art-2">Article 2</a>), and they are used
+              within the purpose of personalized recommendations (<a class="x" href="#art-1">Article 1</a>, subparagraph 6) of which
+              we have given notice before. This revision takes effect on <span class="tbd">[시행일]</span>.
+              <!-- FEV-1536. 정정이 아니라 개정인 것은 처리가 바뀌기 때문이다(랭커가 열람·필터·제공 기록을 읽기 시작한다) — 9월 16일 정정은
+                   「처리는 그대로, 기재만 틀림」이었다. 언어는 이미 운영에서 하던 처리라 「함께 바로잡은 것」에 둔다(4차·7차와 같은 꼴).
+                   게시일 시행은 5차와 같은 판단이다(항목·목적이 늘지 않아 제14조 제1항의 30일 고지 대상이 아니다). ⚠️ 같은 항의 「시행 7일 전」
+                   고지를 지키려면 시행일을 게시일 + 7일로 잡을 것. 머리말 「최종 수정」의 [게시일]과 이 항목의 [시행일] 둘은 서버 기능이 운영에 나간 뒤 채운다 — 시행일을 게시일보다 뒤로 잡으면 「최종 수정」 괄호에 그 시행일을 적고 이 항목을 6차처럼 사전 고지 꼴로 바꾼다.
+                   privacy-version·recommend-push-version 은 건드리지 않았다(6차 주석의 「다시 개정하는 날 올릴 것」은 따로 판단). --></li>
           </ol>
         </section>
 
